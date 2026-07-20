@@ -1,0 +1,68 @@
+{
+  "data_type": "synthetic demonstration data",
+  "contains_real_patient_data": false,
+  "seed": 20260720,
+  "patients": 1000,
+  "episodes": 4028,
+  "columns": 118,
+  "curve_arrays": {
+    "spep": [
+      4028,
+      300
+    ],
+    "upep": [
+      4028,
+      300
+    ],
+    "isub": [
+      4028,
+      6,
+      300
+    ],
+    "serum_isub": [
+      4028,
+      6,
+      300
+    ],
+    "urine_isub": [
+      4028,
+      6,
+      300
+    ],
+    "urine_24h_isub": [
+      4028,
+      6,
+      300
+    ],
+    "x": [
+      300
+    ]
+  },
+  "ep_state_counts": {
+    "NORMAL": 897,
+    "STABLE_MONOCLONAL": 437,
+    "POLYCLONAL": 401,
+    "NEW_MONOCLONAL": 382,
+    "TREATMENT_RESPONSE": 301,
+    "LIVER_BETA_GAMMA_BRIDGING": 263,
+    "PROGRESSIVE_MONOCLONAL": 261,
+    "ACUTE_INFLAMMATION": 240,
+    "HYPOGAMMAGLOBULINEMIA": 233,
+    "CHRONIC_INFLAMMATION": 199,
+    "RELAPSE": 149,
+    "NEPHROTIC": 144,
+    "BICLONAL": 121
+  },
+  "split_counts": {
+    "train": 2809,
+    "validation": 629,
+    "test": 590
+  },
+  "includes_fixed_demo_cases": [
+    "EP-0001716",
+    "EP-0003716",
+    "EP-0005252",
+    "EP-0006558",
+    "EP-0016099"
+  ]
+}

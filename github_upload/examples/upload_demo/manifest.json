@@ -1,0 +1,47 @@
+{
+  "data_type": "synthetic upload demonstration data",
+  "contains_real_patient_data": false,
+  "seed": 20260720,
+  "patients": 100,
+  "episodes": 403,
+  "includes_fixed_demo_cases": [
+    "EP-0005252",
+    "EP-0003716",
+    "EP-0016099",
+    "EP-0006558",
+    "EP-0001716"
+  ],
+  "curve_arrays": {
+    "spep": [
+      403,
+      300
+    ],
+    "upep": [
+      403,
+      300
+    ],
+    "isub": [
+      403,
+      6,
+      300
+    ],
+    "serum_isub": [
+      403,
+      6,
+      300
+    ],
+    "urine_isub": [
+      403,
+      6,
+      300
+    ],
+    "urine_24h_isub": [
+      403,
+      6,
+      300
+    ],
+    "x": [
+      300
+    ]
+  }
+}

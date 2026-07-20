@@ -1,0 +1,37 @@
+[
+  {
+    "key": "daratumumab_only",
+    "title": "1 · Daratumumab only",
+    "patient_id": "SYN-001311",
+    "episode_id": "EP-0005252",
+    "summary": "Treatment response 후 endogenous component는 소실되고 작은 therapeutic IgG-kappa peak만 남은 사례"
+  },
+  {
+    "key": "endogenous_igg_kappa",
+    "title": "2 · Endogenous IgG-kappa",
+    "patient_id": "SYN-000934",
+    "episode_id": "EP-0003716",
+    "summary": "Daratumumab 비노출 상태에서 longitudinally 지속되는 endogenous IgG-kappa clone"
+  },
+  {
+    "key": "complete_overlap",
+    "title": "3 · Daratumumab + complete overlap",
+    "patient_id": "SYN-004018",
+    "episode_id": "EP-0016099",
+    "summary": "Therapeutic antibody와 endogenous IgG-kappa component가 완전히 겹쳐 안전 보류가 필요한 사례"
+  },
+  {
+    "key": "hidden_m_hypogamma",
+    "title": "4 · Hidden M-protein in hypogammaglobulinemia",
+    "patient_id": "SYN-001641",
+    "episode_id": "EP-0006558",
+    "summary": "Gamma fraction 0.5 g/dL 미만 배경에 작은 restricted component가 숨어 있는 사례"
+  },
+  {
+    "key": "selective_proteinuria",
+    "title": "5 · Selective proteinuria",
+    "patient_id": "SYN-000430",
+    "episode_id": "EP-0001716",
+    "summary": "UPEP albumin + alpha-1 + beta 합계가 80%를 초과하는 selective glomerular pattern"
+  }
+]
